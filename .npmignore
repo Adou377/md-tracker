@@ -1,0 +1,15 @@
+# npmignore - 发布时忽略的文件
+
+# 开发相关
+*.log
+.DS_Store
+
+# 测试
+test/
+*.test.js
+*.spec.js
+
+# 配置文件
+.eslintrc*
+.prettierrc*
+.editorconfig

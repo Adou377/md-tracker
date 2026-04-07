@@ -1,0 +1,36 @@
+{
+  "name": "md-tracker",
+  "version": "1.0.0",
+  "description": "轻量级埋点追踪库，支持自动曝光埋点、点击埋点和手动埋点",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
+  "type": "module",
+  "files": [
+    "src",
+    "types"
+  ],
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "types": "./types/index.d.ts"
+    }
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tracking",
+    "analytics",
+    "exposure",
+    "click",
+    "埋点"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "devDependencies": {},
+  "peerDependencies": {}
+}
